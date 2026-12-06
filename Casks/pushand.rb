@@ -1,6 +1,6 @@
 cask "pushand" do
-  version "1.0.24"
-  sha256 "ae2c94b6e8d644ab2ae9ba5219987986b1deca1dd825a8ef8e269bb6305e4abe"
+  version "1.0.25"
+  sha256 "4201d974a1a0fe7133c4dd15e909afeda1c1f586806f7e3150a0660bc19de605"
 
   url "https://downloads.pushand.com/Pushand-#{version}.dmg"
   name "push&"
